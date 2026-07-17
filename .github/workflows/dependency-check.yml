@@ -21,7 +21,7 @@ jobs:
           # https://nvd.nist.gov/developers/request-an-api-key and store it as
           # a repository secret named NVD_API_KEY.
         env:
-          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          NVD_API_KEY: ${{ secrets.e8aba976-6040-4ac4-8ace-9cc50dbfb943 }}
 
       - name: Upload Report
         uses: actions/upload-artifact@v4
