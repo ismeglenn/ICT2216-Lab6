@@ -2,6 +2,8 @@ import js from "@eslint/js";
 import globals from "globals";
 import { defineConfig } from "eslint/config";
 import security from "eslint-plugin-security";
+import securityNode from "eslint-plugin-security-node";
+import noUnsanitized from "eslint-plugin-no-unsanitized";
 
 export default defineConfig([
   {
@@ -11,6 +13,8 @@ export default defineConfig([
     plugins: {
       js,
       security,
+      "security-node": securityNode,
+      "no-unsanitized": noUnsanitized,
     },
 
     extends: ["js/recommended"],
@@ -26,6 +30,11 @@ export default defineConfig([
       "security/detect-child-process": "warn",
       "security/detect-non-literal-fs-filename": "warn",
       "security/detect-object-injection": "warn",
+      "security-node/detect-crlf": "warn",
+
+      "no-unsanitized/method": "error",
+      "no-unsanitized/property": "error",
+
     },
   },
 
