@@ -12,7 +12,7 @@
     "eslint-plugin-security": "^4.0.1",
     "eslint-plugin-security-node": "^1.1.4",
     "globals": "^17.7.0",
-    "mocha": "^11.7.6",
+    "mocha": "^11.8.0",
     "selenium-webdriver": "^4.45.0"
   },
   "scripts": {
